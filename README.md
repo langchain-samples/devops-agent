@@ -1,5 +1,5 @@
 # devops-agent
 
-agent that can manage kubernetes resources
+An agent for managing Kubernetes resources.
 
 Can you see me Robin?
